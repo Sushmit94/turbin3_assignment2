@@ -1,0 +1,25 @@
+{
+  "name": "solana-spl-mpl-core",
+  "version": "1.0.0",
+  "description": "Mint SPL tokens and MPL Core NFTs on Solana Devnet",
+  "main": "src/index.ts",
+  "scripts": {
+    "mint-token": "ts-node src/mintSplToken.ts",
+    "mint-nft": "ts-node src/mintNft.ts",
+    "setup": "ts-node src/setup.ts"
+  },
+  "dependencies": {
+    "@metaplex-foundation/mpl-core": "^1.4.1",
+    "@metaplex-foundation/umi": "^1.0.0",
+    "@metaplex-foundation/umi-bundle-defaults": "^1.0.0",
+    "@solana/spl-token": "^0.4.13",
+    "@solana/web3.js": "^1.98.2",
+    "bs58": "^5.0.0",
+    "dotenv": "^16.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  }
+}
